@@ -12,7 +12,7 @@ English · [简体中文](README.zh-CN.md) · [Screenshots](#screenshots) · [In
 ![Dune Rev Details View showing game logo, Hero media, play controls, summary cards, and details sidebar](Screenshots/details-view.png)
 
 > [!IMPORTANT]
-> **Dune Rev 2.4.0** is a standalone stable release. Install the `.pthm` package and customize options with **ThemeModifier**; no extra helper extension is required. If you previously installed a **Dune Materials** preview extension, disable it before using 2.4.0. See the [2.4.0 release notes](docs/releases/v2.4.0.md) for details.
+> **Dune Rev 2.4.1** fixes scrolling in the Playnite Add-ons window. Install the `.pthm` package and use **ThemeModifier** to customize the theme. If you previously installed a **Dune Materials** preview extension, disable it before updating. See the [release notes](docs/releases/v2.4.1.md).
 
 Based on [Dune](https://github.com/sakasakiking/Dune) by sakasakiking, Dune Rev pairs a low-glare dark interface with quick access to game information, media, and optional Playnite extensions.
 
@@ -185,7 +185,7 @@ Restart Playnite after changing banner files. When a game has multiple platforms
 
 ## Companion Extension Status
 
-Dune Rev 2.4.0 runs cleanly on its own. The optional **Dune Materials** companion extension (bringing realtime soft glass materials, continuous panel transitions, enhanced media previews, and automatic Hero playback) remains in development for a future release.
+Dune Rev runs on its own. The optional **Dune Materials** companion extension (bringing realtime soft glass materials, continuous panel transitions, enhanced media previews, and automatic Hero playback) remains in development for a future release.
 
 ## FAQ & Feedback
 

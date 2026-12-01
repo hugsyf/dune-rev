@@ -12,7 +12,7 @@
 ![Dune Rev 详情视图：展示游戏 Logo、Hero 媒体、游玩操作区、摘要卡片与信息栏](Screenshots/details-view.png)
 
 > [!IMPORTANT]
-> **Dune Rev 2.4.0** 为独立正式版，安装 `.pthm` 主题包并通过 **ThemeModifier** 调整选项即可使用，无需额外辅助扩展。此前安装过 **Dune Materials** 预览扩展的用户，请先停用该预览扩展再使用 2.4.0。详见 [2.4.0 更新与安装说明](docs/releases/v2.4.0.md)。
+> **Dune Rev 2.4.1** 修复了 Playnite 附加组件窗口的滚动问题。安装 `.pthm` 主题包后，可通过 **ThemeModifier** 调整主题选项。此前安装过 **Dune Materials** 预览扩展的用户，请在更新前停用该预览扩展。详见 [更新与安装说明](docs/releases/v2.4.1.md)。
 
 Dune Rev 基于 sakasakiking 的 [Dune](https://github.com/sakasakiking/Dune)，以低眩光的深色界面展示游戏库，并整合常用游戏信息、媒体内容与各类可选扩展。
 
@@ -185,7 +185,7 @@ Dune Rev 基于 sakasakiking 的 [Dune](https://github.com/sakasakiking/Dune)，
 
 ## 配套扩展说明
 
-Dune Rev 2.4.0 可独立完整运行。可选配套扩展 **Dune Materials**（提供实时玻璃材质、连续展开过渡、增强媒体预览与 Hero 自动播放等功能）仍在开发中，将在后续版本推出。
+Dune Rev 可独立运行。可选配套扩展 **Dune Materials**（提供实时玻璃材质、连续展开过渡、增强媒体预览与 Hero 自动播放等功能）仍在开发中，将在后续版本推出。
 
 ## 常见问题与反馈
 

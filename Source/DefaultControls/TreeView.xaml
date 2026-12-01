@@ -20,7 +20,7 @@
         <Setter Property="Padding" Value="8" />
         <Setter Property="Template"><Setter.Value><ControlTemplate TargetType="TreeView">
             <Border Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}" BorderThickness="{TemplateBinding BorderThickness}">
-                <ScrollViewer Focusable="False" Padding="{TemplateBinding Padding}" CanContentScroll="True"
+                <ScrollViewer Focusable="False" Padding="{TemplateBinding Padding}"
                               HorizontalScrollBarVisibility="{TemplateBinding ScrollViewer.HorizontalScrollBarVisibility}"
                               VerticalScrollBarVisibility="{TemplateBinding ScrollViewer.VerticalScrollBarVisibility}">
                     <ItemsPresenter />

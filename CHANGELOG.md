@@ -1,5 +1,9 @@
 # Changelog
 
+## v2.4.1 - 2026-12-01
+
+- Fix scrolling that skips extension settings in the Playnite Add-ons window (#8).
+
 ## v2.4.0 - 2026-11-17
 
 - Unify menus, dropdowns, tooltips, inputs, lists, tables and navigation controls with consistent spacing, selection and keyboard focus.
